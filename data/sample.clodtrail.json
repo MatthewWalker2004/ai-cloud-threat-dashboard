@@ -1,0 +1,209 @@
+{
+  "Records": [
+    {
+      "eventTime": "2026-04-29T10:15:00Z",
+      "eventSource": "signin.amazonaws.com",
+      "eventName": "ConsoleLogin",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "admin-user"
+      },
+      "responseElements": {
+        "ConsoleLogin": "Failure"
+      }
+    },
+    {
+      "eventTime": "2026-04-29T10:30:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateAccessKey",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.22",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "developer-user"
+      }
+    },
+    {
+      "eventTime": "2026-04-29T11:00:00Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "AuthorizeSecurityGroupIngress",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "192.0.2.44",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "cloud-admin"
+      },
+      "requestParameters": {
+        "ipPermissions": {
+          "items": [
+            {
+              "ipRanges": {
+                "items": [
+                  {
+                    "cidrIp": "0.0.0.0/0"
+                  }
+                ]
+              },
+              "fromPort": 22,
+              "toPort": 22
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eventTime": "2026-04-29T11:30:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "PutBucketPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.77",
+      "userIdentity": {
+        "type": "IAMUser",
+        "userName": "storage-admin"
+      }
+    },
+    {
+      "eventTime": "2026-04-29T12:00:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "AttachUserPolicy",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "198.51.100.80",
+      "userIdentity": {
+        "type": "Root",
+        "userName": "Root"
+      }
+    },
+    {
+  "eventTime": "2026-04-29T12:15:00Z",
+  "eventSource": "signin.amazonaws.com",
+  "eventName": "ConsoleLogin",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "203.0.113.20",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "developer-user"
+  },
+  "responseElements": {
+    "ConsoleLogin": "Success"
+  }
+},
+{
+  "eventTime": "2026-04-29T12:30:00Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "ListBuckets",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "203.0.113.25",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "storage-admin"
+  }
+},
+{
+  "eventTime": "2026-04-29T12:45:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "DescribeInstances",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.30",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "cloud-admin"
+  }
+},
+{
+  "eventTime": "2026-04-29T13:00:00Z",
+  "eventSource": "ec2.amazonaws.com",
+  "eventName": "AuthorizeSecurityGroupIngress",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "192.0.2.50",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "network-admin"
+  },
+  "requestParameters": {
+    "ipPermissions": {
+      "items": [
+        {
+          "ipRanges": {
+            "items": [
+              {
+                "cidrIp": "203.0.113.10/32"
+              }
+            ]
+          },
+          "fromPort": 22,
+          "toPort": 22
+        }
+      ]
+    }
+  }
+},
+{
+  "eventTime": "2026-04-29T13:15:00Z",
+  "eventSource": "cloudtrail.amazonaws.com",
+  "eventName": "StopLogging",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.90",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin-user"
+  }
+},
+{
+  "eventTime": "2026-04-29T13:30:00Z",
+  "eventSource": "cloudtrail.amazonaws.com",
+  "eventName": "DeleteTrail",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.91",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin-user"
+  }
+},
+{
+  "eventTime": "2026-04-29T13:45:00Z",
+  "eventSource": "iam.amazonaws.com",
+  "eventName": "CreateUser",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "203.0.113.88",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin-user"
+  },
+  "requestParameters": {
+    "userName": "new-temp-user"
+  }
+},
+{
+  "eventTime": "2026-04-29T14:00:00Z",
+  "eventSource": "iam.amazonaws.com",
+  "eventName": "AttachRolePolicy",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "203.0.113.89",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin-user"
+  },
+  "requestParameters": {
+    "roleName": "DataPipelineRole",
+    "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+  }
+},
+{
+  "eventTime": "2026-04-29T14:15:00Z",
+  "eventSource": "iam.amazonaws.com",
+  "eventName": "PutUserPolicy",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "203.0.113.90",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "admin-user"
+  },
+  "requestParameters": {
+    "userName": "developer-user",
+    "policyName": "InlineAdminPolicy"
+  }
+}
+  ]
+}
