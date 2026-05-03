@@ -388,24 +388,25 @@ Recommended remediation steps include verifying the activity, reviewing CloudTra
 
 ## Dashboard Preview
 
-Add screenshots here once available.
+### Summary Metrics
 
-Example:
+![Dashboard Summary](assets/dashboard-summary.png)
 
-```md
-![Dashboard Overview](assets/dashboard-overview.png)
+### Alerts by Severity
+
+![Alerts by Severity](assets/severity-chart.png)
+
+### Top Source IPs
+
+![Top Source IPs](assets/source-ip-chart.png)
+
+### Detected Security Alerts
+
 ![Alert Table](assets/alert-table.png)
-![AI Alert Explanation](assets/ai-alert-explanation.png)
-```
 
-Recommended screenshots to add:
+### AI Alert Explanation
 
-- Dashboard overview
-- Alert table
-- Severity chart
-- Source IP chart
-- AI explanation output
-
+![AI Alert Explanation](assets/ai-explanation.png)
 ---
 
 ## Current MVP Status
